@@ -1,0 +1,15 @@
+[project]
+name = "ocrsnipper"
+version = "0.1.0"
+description = "A macOS menu bar OCR application that captures screenshots and extracts text using Tesseract"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pystray>=0.19.5",
+    "pillow>=10.0.0",
+    "pytesseract>=0.3.10",
+    "pyobjc-framework-Cocoa>=10.0",
+    "pyobjc-framework-Quartz>=10.0",
+    "pyobjc-framework-ApplicationServices>=10.0",
+    "pyinstaller>=6.0.0",
+]
